@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IvoirTalent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="head1">
+        <div class="head2">
+            <a href="#" class="logo" aria-label="JobFinder — Accueil">
+                <strong>IvoirTalent</strong>
+            </a>
+
+            <nav class="nav1" role="navigation" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="#Accueil">Accueil</a></li>
+                    <li><a href="#Offres">Offres</a></li>
+                    <li><a href="#À propos">À propos</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="auth-actions">
+                <a href="#" id="btnCandidat" class="btn btn-outline">Candidat</a>
+                <a href="#" id="btnRecruteur" class="btn btn-outline">Recruteur</a>
+            </div>
+        </div>
+        <!-- les sous bouton Candidat et Recruteur -->
+        <div class="sous-bouton">
+            <div id="optionsCandidat" class="hidden">
+                <button id="btnInscriptionC" type="button">Inscription</button>
+                <button id="btnConnexionC" type="button">Connexion</button>
+            </div>
+            <div id="optionsRecruteur" class="hidden">
+                <button id="btnInscriptionR" type="button">Inscription</button>
+                <button id="btnConnexionR" type="button">Connexion</button>
+            </div>
+        </div>
+
+
+
+        <!-- formulaire Candidat -->
+
+        <div id="formInscriptionC" class="hidden">
+            <h3> Inscription Candidat </h3>
+            <form class="box">
+                <input type="text" id="nomCandidatInscription" placeholder="nom complet" name="nomCandidatInscription"
+                    required>
+                <input type="email" id="emailCandidatInscription" placeholder="mail" name="emailCandidatInscription"
+                    required>
+                <input type="password" id="passwordCandidatInscription" placeholder="mot de passe"
+                    name="passwordCandidatInscription" required>
+                <button type="submit" class="btn btn-primary">S'inscrire</button>
+            </form>
+        </div>
+
+
+        <div id="formConnexionC" class="hidden">
+            <h3> Connexion Candidat </h3>
+            <form class="box">
+                <input type="email" id="emailCandidat" placeholder="mail" name="emailCandidat" required>
+                <input type="password" id="passwordCandidat" placeholder="mot de passe" name="passwordCandidat"
+                    required>
+                <button type="submit" class="btn btn-primary">Se connecter</button>
+            </form>
+        </div>
+
+        <!-- formulaire Recruteur -->
+
+        <div id="formInscriptionR" class="hidden">
+            <h3> Inscription Recruteur </h3>
+            <form class="box">
+                <input type="text" id="nomRecruteurInscription" placeholder="nom complet" name="nomRecruteurInscription"
+                    required>
+                <input type="email" id="emailRecruteurInscription" placeholder="mail" name="emailRecruteurInscription"
+                    required>
+                <input type="password" id="passwordRecruteurInscription" placeholder="mot de passe"
+                    name="passwordRecruteurInscription" required>
+                <button type="submit" class="btn btn-primary">S'inscrire</button>
+            </form>
+        </div>
+
+        <div id="formConnexionR" class="hidden">
+            <h3> Connexion Recruteur </h3>
+            <form class="box">
+                <input type="email" id="emailRecruteur" placeholder="mail" name="emailRecruteur" required>
+                <input type="password" id="passwordRecruteur" placeholder="mot de passe" name="passwordRecruteur"
+                    required>
+                <button type="submit" class="btn btn-primary">Se connecter</button>
+            </form>
+        </div>
+    </header>
+
+    <!-- section hero -->
+
+    <section class="hero">
+        <div class="container hero-inner" id="search" role="region" aria-label="Recherche d'emploi">
+            <h1>Transforme ton talent en carrière qui te passionne</h1>
+            <p> Découvre des offres adaptées à tes compétences et à tes ambitions.</p>
+
+            <form id="job-search-form" class="search-form" role="search" aria-label="Formulaire de recherche d'offres">
+                <div class="hero1">
+                    <label for="q" class="sr-only">poste </label>
+                    <input id="posteInput" name="q" type="search" placeholder="Ex : Servante, Maçon..."
+                        autocomplete="off" data-js="search-keyword" />
+                </div>
+
+                <div class="hero1">
+                    <label for="localisation" class="hero2">Localisation</label>
+                    <select id="localisation" name="type" data-js="search-type">
+                        <option value="">Selectionné une ville</option>
+                        <option value="Sinematiali">Sinematiali</option>
+                        <option value="Korhogo">Korhogo</option>
+                        <option value="Ferké">Ferké</option>
+                        <option value="Ouangolo">Ouangolo</option>
+                        <option value="Boundiali">Boundiali</option>
+                        <option value="Tengréla">Tengréla</option>
+                        <option value="Odienné">Odienné</option>
+                    </select>
+
+                </div>
+
+                <button type="submit" id="btn-search" data-js="search-submit">Rechercher</button>
+            </form>
+        </div>
+        <!-- boutton publier une offre-->
+
+        <div class="publier-offre">
+            <button type="button" id="btnPublier">
+                Publier une offre
+            </button>
+        </div>
+        <!-- sous option publier-->
+        <div id="optionsPublier" class="hidden">
+            <button id="btnPublierConnexion" type="button">Connexion Recruteur</button>
+        </div>
+
+    </section>
+
+    <section class="des-offres">
+
+        <div id="Offres" class="container">
+
+            <!-- Offre 1 -->
+            <article class="offre" data-id="job-002" role="article" aria-labelledby="job-002-title">
+                <div class="offre-body">
+
+                    <h3 id="job-002-title">Electricien bâtiment</h3>
+                    <p class="company">Ferké — <span class="location">Ferké, Côte d'Ivoire</span></p>
+
+                    <p> Particulier recherche un électricien bâtiment pour un contrat dans la ville
+                        de Ferké</p>
+                    <ul class="offre-details">
+                        <li><a href="tel:+225 0501262723">+225 0501262723</a></li>
+                        <li>possibilité de logement</li>
+                    </ul>
+                </div>
+
+                <footer class="offre-footer">
+                    <time datetime="2025-09-25">Publié le 25 sept. 2025</time>
+                    <div class="card-actions">
+                        <a href="#" class="btn btn-primary" data-js="apply-job" data-jobid="job-002">Postuler</a>
+                    </div>
+                </footer>
+            </article>
+
+            <!-- Offre 2 -->
+            <article class="offre" data-id="job-003" role="article" aria-labelledby="job-003-title">
+                <div class="offre-body">
+
+                    <h3 id="job-003-title">Manœuvre bâtiment</h3>
+                    <p class="company">Korhogo — <span class="location">Korhogo, Côte d'Ivoire</span></p>
+
+                    <p> Une entreprise de construction recherche 25 manœuvres bâtiment pour la
+                        construction d'un collège
+                        dans la ville de Korhogo</p>
+                    <ul class="offre-details">
+                        <li><a href="tel:+225 0745678901">+225 0745678901</a></li>
+                        <li> 8h-17h, 5.000 FCFA/jour</li>
+                    </ul>
+                </div>
+                <footer class="offre-footer">
+                    <time datetime="2025-09-20">Publié le 20 sept. 2025</time>
+                    <div class="card-actions">
+                        <a href="#" class="btn btn-primary" data-js="apply-job" data-jobid="job-003">Postuler</a>
+                    </div>
+                </footer>
+            </article>
+
+            <!-- Offre 3 -->
+            <article class="offre" data-id="job-004" role="article" aria-labelledby="job-004-title">
+                <div class="offre-body">
+
+                    <h3 id="job-004-title">Servante</h3>
+                    <p class="company">Sinematiali — <span class="location">Sinematiali, Côte d'Ivoire</span></p>
+
+                    <p> Un particulier recherche une servante pour travailler dans une maison
+                        familiale à Sinematiali</p>
+                    <ul class="offre-details">
+                        <li><a href="tel:+225 0556789123">+225 0556789123</a></li>
+                        <li> Logement possible</li>
+                    </ul>
+                </div>
+                <footer class="offre-footer">
+                    <time datetime="2025-09-18">Publié le 18 sept. 2025</time>
+                    <div class="card-actions">
+                        <a href="#" class="btn btn-primary" data-js="apply-job" data-jobid="job-004">Postuler</a>
+                    </div>
+                </footer>
+            </article>
+        </div>
+    </section>
+
+    <div class="pagination">
+        <a href="#" class="disabled">Précédent</a>
+        <a href="page2.html">Suivant</a>
+    </div>
+
+
+    <!-- À propos-->
+    <section class="À propos">
+        <div id="about" class="about container" aria-label="À propos">
+
+            <h2>À propos d'IvoirTalent</h2><br>
+            <p>
+                <strong><i>IvoirTalent </i></strong>est une plateforme de recherche d'emploi spécialement conçue pour
+                les
+                jeunes du nord de
+                la Côte
+                d'Ivoire. Elle a pour mission de faciliter l'accès à l'information sur les opportunités
+                professionnelles, de
+                rapprocher candidats et recruteurs, et de simplifier le processus de candidature. <br>
+
+                Grâce à <strong><i>IvoirTalent </i></strong>, les jeunes peuvent consulter facilement les offres
+                d'emploi, postuler en ligne
+                et
+                mettre en avant leurs compétences. Les recruteurs, de leur côté, peuvent publier leurs annonces et
+                trouver
+                rapidement des profils adaptés.
+
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Section footer-->
+    <section id="Contact">
+
+        <footer id="contact" class="site-footer" role="contentinfo">
+            <div class="container footer-inner">
+                <div class="footer-col">
+                    <h4>IvoirTalent</h4>
+                    <p>© <span id="year">2025</span> IvoirTalent. Tous droits réservés.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <p>Email: <a href="mailto:odjejaures610@gmail.com">odjejaures610@gmail.com</a></p>
+                    <p>Téléphone: <a href="tel:+2250778351317">+225 07 783 513 17</a></p>
+
+                </div>
+
+                <div class="footer-col">
+                    <h4>Liens</h4>
+                    <ul>
+                        <li><a href="#Accueil">Accueil</a></li>
+                        <li><a href="#Offres">Offres</a></li>
+                        <li><a href="#À propos">À propos</a></li>
+                        <li><a href="#Contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+    <script src="index.js"></script>
+
+</body>
+
+</html>
